@@ -1,0 +1,73 @@
+Feature,Mean_ABS_SHAP
+Pam50 + Claudin-low subtype_LumA,0.00029061740702034724
+Cellularity_High,0.0001696646722999128
+3-Gene classifier subtype_ER+/HER2- Low Prolif,0.00015582833465368177
+Hormone Therapy_No,0.00014089986407089236
+Type of Breast Surgery_Breast Conserving,0.00012354422533430697
+Pam50 + Claudin-low subtype_Basal,0.00011410265081418253
+Integrative Cluster_7,0.00010869907443458789
+Type of Breast Surgery_Mastectomy,8.441773513045799e-05
+Cellularity_Low,8.396815793298712e-05
+Integrative Cluster_9,8.090313223629362e-05
+Oncotree Code_IDC,6.741450897430186e-05
+3-Gene classifier subtype_ER+/HER2- High Prolif,6.72648774111907e-05
+Cancer Type Detailed_Breast Invasive Lobular Carcinoma,6.650514047880555e-05
+Mutation Count,6.619226169233168e-05
+Tumor Size,6.5534393894857e-05
+Primary Tumor Laterality_Right,6.255447718220454e-05
+HER2 status measured by SNP6_Loss,6.204481169836639e-05
+Lymph nodes examined positive,6.166742025356395e-05
+Tumor Other Histologic Subtype_Ductal/NST,6.080476091283528e-05
+HER2 status measured by SNP6_Gain,5.8575226419272655e-05
+Tumor Other Histologic Subtype_Lobular,5.7545232065883666e-05
+Chemotherapy_Yes,5.24331739699846e-05
+Hormone Therapy_Yes,5.139490302649727e-05
+ER status measured by IHC_Positve,4.907810182944956e-05
+Cancer Type Detailed_Breast Mixed Ductal and Lobular Carcinoma,4.5840748725576284e-05
+Pam50 + Claudin-low subtype_Normal,4.13851815652709e-05
+Integrative Cluster_8,4.04108158865128e-05
+Chemotherapy_No,3.7718929886976095e-05
+Tumor Other Histologic Subtype_Mixed,3.585419351480368e-05
+HER2 Status_Negative,3.42691162826997e-05
+Cellularity_Moderate,3.387262365886255e-05
+PR Status_Positive,3.263943943223608e-05
+Age at Diagnosis,3.060882035090804e-05
+Pam50 + Claudin-low subtype_Her2,2.676970101203532e-05
+3-Gene classifier subtype_ER-/HER2-,2.6614272516376073e-05
+Integrative Cluster_2,2.3363844853450467e-05
+Inferred Menopausal State_Post,1.9916427347580653e-05
+PR Status_Negative,1.4108371929018995e-05
+Primary Tumor Laterality_Left,1.34486551864248e-05
+Neoplasm Histologic Grade,1.3039499395588815e-05
+Tumor Stage,1.1511982445247307e-05
+Inferred Menopausal State_Pre,5.953310971314217e-06
+ER status measured by IHC_Negative,3.7326259255121597e-06
+Cancer Type Detailed_Breast Invasive Ductal Carcinoma,2.8310216957504484e-06
+Integrative Cluster_6,1.2960955796332384e-06
+ER Status_Positive,3.8929225038342854e-07
+3-Gene classifier subtype_HER2+,0.0
+ER Status_Negative,0.0
+Oncotree Code_IMMC,0.0
+Oncotree Code_BREAST,0.0
+Nottingham prognostic index,0.0
+Oncotree Code_ILC,0.0
+Integrative Cluster_4ER-,0.0
+Oncotree Code_MDLC,0.0
+Integrative Cluster_5,0.0
+Cancer Type Detailed_Breast,0.0
+Integrative Cluster_4ER+,0.0
+Integrative Cluster_3,0.0
+Integrative Cluster_10,0.0
+Integrative Cluster_1,0.0
+Pam50 + Claudin-low subtype_claudin-low,0.0
+HER2 status measured by SNP6_Neutral,0.0
+Pam50 + Claudin-low subtype_NC,0.0
+Pam50 + Claudin-low subtype_LumB,0.0
+HER2 Status_Positive,0.0
+Tumor Other Histologic Subtype_Medullary,0.0
+Tumor Other Histologic Subtype_Mucinous,0.0
+Tumor Other Histologic Subtype_Other,0.0
+Tumor Other Histologic Subtype_Tubular/ cribriform,0.0
+Cohort,0.0
+Cancer Type_Breast Cancer,0.0
+Cancer Type Detailed_Breast Invasive Mixed Mucinous Carcinoma,0.0

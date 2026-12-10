@@ -1,0 +1,8 @@
+Biological Category,Mean Absolute SHAP
+Treatment Characteristics,7.061171773858758e-05
+Tumor Genomic Characteristics,6.619226169233168e-05
+Molecular Subtype,3.86914776651061e-05
+Tumor Progression,3.4678449148417056e-05
+Tumor Morphology,3.352506180476507e-05
+HER2 Biology,3.097783088006775e-05
+Hormone Receptor Biology,1.665797189443337e-05

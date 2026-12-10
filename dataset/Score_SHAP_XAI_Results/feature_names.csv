@@ -1,0 +1,73 @@
+0
+Age at Diagnosis
+Cohort
+Neoplasm Histologic Grade
+Lymph nodes examined positive
+Tumor Size
+Tumor Stage
+Mutation Count
+Nottingham prognostic index
+Type of Breast Surgery_Breast Conserving
+Type of Breast Surgery_Mastectomy
+ER status measured by IHC_Negative
+ER status measured by IHC_Positve
+ER Status_Negative
+ER Status_Positive
+HER2 status measured by SNP6_Gain
+HER2 status measured by SNP6_Loss
+HER2 status measured by SNP6_Neutral
+HER2 Status_Negative
+HER2 Status_Positive
+Tumor Other Histologic Subtype_Ductal/NST
+Tumor Other Histologic Subtype_Lobular
+Tumor Other Histologic Subtype_Medullary
+Tumor Other Histologic Subtype_Mixed
+Tumor Other Histologic Subtype_Mucinous
+Tumor Other Histologic Subtype_Other
+Tumor Other Histologic Subtype_Tubular/ cribriform
+Hormone Therapy_No
+Hormone Therapy_Yes
+Inferred Menopausal State_Post
+Inferred Menopausal State_Pre
+Primary Tumor Laterality_Left
+Primary Tumor Laterality_Right
+Cancer Type_Breast Cancer
+Cancer Type Detailed_Breast
+Cancer Type Detailed_Breast Invasive Ductal Carcinoma
+Cancer Type Detailed_Breast Invasive Lobular Carcinoma
+Cancer Type Detailed_Breast Invasive Mixed Mucinous Carcinoma
+Cancer Type Detailed_Breast Mixed Ductal and Lobular Carcinoma
+Cellularity_High
+Cellularity_Low
+Cellularity_Moderate
+Chemotherapy_No
+Chemotherapy_Yes
+Pam50 + Claudin-low subtype_Basal
+Pam50 + Claudin-low subtype_Her2
+Pam50 + Claudin-low subtype_LumA
+Pam50 + Claudin-low subtype_LumB
+Pam50 + Claudin-low subtype_NC
+Pam50 + Claudin-low subtype_Normal
+Pam50 + Claudin-low subtype_claudin-low
+Integrative Cluster_1
+Integrative Cluster_10
+Integrative Cluster_2
+Integrative Cluster_3
+Integrative Cluster_4ER+
+Integrative Cluster_4ER-
+Integrative Cluster_5
+Integrative Cluster_6
+Integrative Cluster_7
+Integrative Cluster_8
+Integrative Cluster_9
+Oncotree Code_BREAST
+Oncotree Code_IDC
+Oncotree Code_ILC
+Oncotree Code_IMMC
+Oncotree Code_MDLC
+3-Gene classifier subtype_ER+/HER2- High Prolif
+3-Gene classifier subtype_ER+/HER2- Low Prolif
+3-Gene classifier subtype_ER-/HER2-
+3-Gene classifier subtype_HER2+
+PR Status_Negative
+PR Status_Positive
